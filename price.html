@@ -266,16 +266,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </p>
             <p class="designated-hotel-steps">
                 <strong>【ご利用の流れ】</strong><br>
-                1. ご予約日時に合わせて、お客様ご自身で上記ホテルへ先にご入室（チェックイン）をお願いいたします。<br>
-                2. ご入室後、LINEまたはSMSにて<strong>「部屋番号」</strong>をお知らせください。ロビー等での待ち合わせはなく、セラピストが直接お部屋へ伺います。<br>
-                <span style="font-size: 12px; color: #64748b;">※ご自宅やご宿泊先ホテル等、その他の場所をご希望の場合は事前にご相談ください。</span>
+                1. ご予約日時の<strong>5〜10分前</strong>を目安に、上記ホテルの<strong>前（建物の前）</strong>でお待ち合わせいたします。<br>
+                2. 到着されましたら、LINEまたはSMSにてご連絡ください。合流後、<strong>一緒に入室</strong>いたします。<br>
+                <span style="font-size: 12px; color: #64748b;">※先に入室されると合流できないため、必ずホテル前でお待ち合わせをお願いいたします。<br>※ご自宅やご宿泊先ホテル等、その他の場所をご希望の場合は事前にご相談ください。</span>
             </p>
         </div>
 
         <div style="text-align: center; margin: 18px auto 6px; max-width: 680px;">
-            <p style="font-size: 14px; font-weight: bold; color: #333333; margin-bottom: 10px;">▼ ホテル カリフォルニア ナチュラル 料金表</p>
-            <img src="hotel-california-price.png" alt="ホテル カリフォルニア ナチュラル 料金表" loading="lazy" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.12);">
-            <p style="font-size: 12px; color: #777777; margin-top: 8px;">※掲載時点の目安料金です。最新の料金や空き状況はホテルへ直接ご確認ください。</p>
+            <details style="background-color: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 12px 16px; text-align: center;">
+                <summary style="cursor: pointer; font-size: 15px; font-weight: bold; color: #1e293b; list-style: none; user-select: none;">
+                    ▼ ホテル カリフォルニア ナチュラル 料金表を見る（クリックで表示）
+                </summary>
+                <div style="margin-top: 14px; text-align: center;">
+                    <a href="javascript:void(0);" onclick="openCaliforniaPriceModal();" style="display: inline-block; text-decoration: none;">
+                        <img src="kanayama-love-hotel.com_price.html[1].png" alt="ホテル カリフォルニア ナチュラル 料金表" loading="lazy" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); cursor: pointer;">
+                        <span style="display: block; font-size: 12px; color: #2563eb; margin-top: 6px; text-decoration: underline;">タップで拡大表示 🔍</span>
+                    </a>
+                    <p style="font-size: 12px; color: #777777; margin-top: 8px; margin-bottom: 0;">※掲載時点の目安料金です。最新の料金や空き状況はホテルへ直接ご確認ください。</p>
+                </div>
+            </details>
         </div>
     </div>
     
@@ -389,6 +398,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 </div>
 
+<div id="california-price-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.88); z-index: 10000; justify-content: center; align-items: center; padding: 16px; box-sizing: border-box; cursor: pointer; overflow-y: auto;" onclick="closeCaliforniaPriceModal();">
+    <div style="position: relative; max-width: 95%; max-height: 92vh; text-align: center; overflow-y: auto;">
+        <img src="kanayama-love-hotel.com_price.html[1].png" alt="ホテル カリフォルニア ナチュラル 料金表（拡大）" style="max-width: 100%; height: auto; border-radius: 10px; box-shadow: 0 0 25px rgba(255,255,255,0.2);">
+        <p style="color: #ffffff; margin-top: 12px; font-size: 15px; font-weight: bold;">タップすると閉じます ✖</p>
+    </div>
+</div>
+
 <audio id="pay-sound" src="お金を落とす1.mp3" preload="auto"></audio>
 <audio id="clock-sound" src="振り子時計.mp3" preload="auto"></audio>
 
@@ -446,6 +462,14 @@ function openMediaModal(modalId, soundId) {
 function closeAllMediaModals() {
     document.getElementById('pay-modal').style.display = 'none';
     document.getElementById('clock-modal').style.display = 'none';
+}
+
+function openCaliforniaPriceModal() {
+    document.getElementById('california-price-modal').style.display = 'flex';
+}
+
+function closeCaliforniaPriceModal() {
+    document.getElementById('california-price-modal').style.display = 'none';
 }
 </script>
 
