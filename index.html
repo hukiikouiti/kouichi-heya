@@ -58,6 +58,12 @@
         .designated-hotel-meta { margin: 0 0 12px 0; font-size: 14px; color: #334155; line-height: 1.7; text-align: center; }
         .designated-hotel-steps { margin: 0; font-size: 14px; color: #475569; line-height: 1.75; }
 
+        /* 指定ホテル見出しの左側の縦線（棒）をなくす */
+        #designated-hotel h3 {
+            border-left: none !important;
+            padding-left: 0 !important;
+        }
+
         /* ▼ 縦並びCTA・説明文・左右下向き点滅矢印（応援いいねボタンのサイズに統一） ▼ */
         .cta-stack-wrap {
             max-width: 560px;
@@ -146,7 +152,7 @@
 
         /* ▼ 修正：メニュー部分が強力なスタイルに巻き込まれないように除外 ▼ */
         @media screen and (max-width: 768px) {
-          body, p, span, li:not(.menu-list li), td, div:not(.menu-list div):not(.menu-list details *):not(.cta-arrow-row):not(.cta-stack-wrap):not(.cta-item-block) { 
+          body, p, span, li:not(.menu-list li), td, div:not(.menu-list div):not(.menu-list details *):not(.cta-arrow-row):not(.cta-stack-wrap):not(.cta-item-block):not(.fixed-cta-bar):not(.fixed-cta-bar div) { 
             font-size: 22px !important; 
             font-weight: 600 !important; 
             line-height: 1.9 !important; 
@@ -157,6 +163,13 @@
           .cta-caption { font-size: 14px !important; }
           .cta-btn-uniform { font-size: 17px !important; }
           .down-arrow-blink { font-size: 20px !important; }
+          .fixed-cta-bar a, .fixed-cta-bar .back-to-top {
+            font-size: 12px !important;
+            line-height: 1.2 !important;
+          }
+          .footer {
+            padding-bottom: 110px !important;
+          }
         }
 
         /* ▼ 追加：スマホ等でメニューが画面からはみ出さないための調整 ▼ */
@@ -487,7 +500,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 </div>
     
-<div style="position: fixed; bottom: 20px; right: 20px; z-index: 999; display: flex; flex-direction: column; gap: 6px; align-items: flex-end;">
+<div class="fixed-cta-bar" style="position: fixed; bottom: 20px; right: 20px; z-index: 999; display: flex; flex-direction: column; gap: 6px; align-items: flex-end;">
     <a href="#top" class="back-to-top" style="position: static; margin: 0;">▲ トップへ</a>
     <div style="display: flex; gap: 6px; align-items: center;">
         <a href="https://lin.ee/NNtARDE" target="_blank" rel="noopener noreferrer" style="background: #06c755; color: #fff; font-size: 12px; font-weight: bold; padding: 12px 10px; border-radius: 8px; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.2); text-align: center;">LINE</a>
