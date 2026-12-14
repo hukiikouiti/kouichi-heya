@@ -4,7 +4,7 @@
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l!='l':'';j.async=true;j.src=
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-NJH9D2DZ');</script>
 <!-- End Google Tag Manager -->
@@ -107,7 +107,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div id="choices-container"></div>
   <div id="explanation-container" class="hidden explanation-box"></div>
   <button id="next-btn" class="hidden next-btn" onclick="nextQuestion()">次の問題へ</button>
- <a href="kuizu.html" class="game-link-btn" style="background: #95a5a6; color: #fff; margin-top: 15px; text-decoration: none;">クイズ選択に戻る</a>
+  <a href="kuizu.html" class="game-link-btn" style="background: #95a5a6; color: #fff; margin-top: 15px; text-decoration: none;">クイズ選択に戻る</a>
+</div>
 
 <!-- 結果発表用のカード -->
 <div class="quiz-card hidden" id="result-container" style="text-align: center;">
@@ -120,33 +121,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- 2列目：予約する（太ボタン） -->
   <a href="https://calendar.app.google/H6ANVr4xboHacg9K9" target="_blank" class="game-link-btn" style="background: linear-gradient(135deg, #27ae60, #219653); color: #fff; display: block; width: 100%; padding: 16px 20px; margin-bottom: 12px; box-sizing: border-box; text-decoration: none; font-size: 1rem;">📅 予約する（空き状況確認・ご予約）</a>
 
-  <!-- 3列目：Xで結果をシェア（確実に反応するように修正） -->
+  <!-- 3列目：Xで結果をシェア -->
   <button onclick="shareToX()" class="game-link-btn" style="background: #000; color: #fff; display: block; width: 100%; padding: 14px 20px; margin-bottom: 12px; box-sizing: border-box; cursor: pointer; font-size: 0.95rem; border: none;">𝕏 で結果をシェアする</button>
 
-<!-- ボタンを格納するエリア -->
-<div style="display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 480px; margin: 0 auto; box-sizing: border-box;">
+  <!-- ボタンを格納するエリア -->
+  <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 480px; margin: 0 auto; box-sizing: border-box;">
 
     <!-- 1段目：「もう一度あそぶ」＆「クイズ選択に戻る」を横並び -->
     <div style="display: flex; gap: 8px; width: 100%;">
-        <button onclick="restartQuiz()" style="flex: 1; padding: 12px 5px; background: #3498db; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
-            もう一度あそぶ
-        </button>
-        <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #7f8c8d; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
-            クイズ選択に戻る
-        </a>
+      <button onclick="restartQuiz()" style="flex: 1; padding: 12px 5px; background: #3498db; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
+        もう一度あそぶ
+      </button>
+      <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #7f8c8d; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+        クイズ選択に戻る
+      </a>
     </div>
 
-    <!-- 2段目：「ゲーム選択に戻る」＆「トップに戻る」を横並びにする場合 -->
+    <!-- 2段目：「ゲーム選択に戻る」＆「トップに戻る」を横並び -->
     <div style="display: flex; gap: 8px; width: 100%;">
-        <!-- ゲーム選択のページ（例: ミニゲーム一覧など）へのリンク -->
-        <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
-            🎮 ゲーム選択に戻る
-        </a>
-        <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #95a5a6; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
-            🏠 トップに戻る
-        </a>
+      <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+        🎮 ゲーム選択に戻る
+      </a>
+      <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #95a5a6; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+        🏠 トップに戻る
+      </a>
     </div>
 
+  </div>
 </div>
 
 <script>
@@ -877,6 +878,10 @@ function startQuiz() {
   showQuestion();
 }
 
+function restartQuiz() {
+  startQuiz();
+}
+
 function showQuestion() {
   answered = false;
   
@@ -978,4 +983,3 @@ window.onload = function() {
 
 </body>
 </html>
-
