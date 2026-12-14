@@ -226,7 +226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div id="gauge-bar" class="gauge-bar"></div>
         </div>
         
-        <!-- リンパ流しステージ（左側に左足、右側に右足が来るよう修正） -->
+        <!-- リンパ流しステージ（左側に左足、右側に右足が来るよう配置） -->
         <div class="rinpa-stage" id="rinpa-stage">
             <!-- 画面に向かって左側のエリア（ユーザーの左足） -->
             <div class="leg-area" id="area-left">
@@ -306,16 +306,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         if (areaRight) {
             areaRight.addEventListener('mousemove', (e) => handleScrape('right', e));
-            areaRight.addEventListener('touchmove', (e) => handleScrape('right', e));
+            areaRight.addEventListener('touchmove', (e) => handleScrape('right', e), { passive: false });
             areaRight.addEventListener('click', (e) => handleScrape('right', e));
-            areaRight.addEventListener('touchstart', (e) => handleScrape('right', e));
+            areaRight.addEventListener('touchstart', (e) => handleScrape('right', e), { passive: false });
         }
 
         if (areaLeft) {
             areaLeft.addEventListener('mousemove', (e) => handleScrape('left', e));
-            areaLeft.addEventListener('touchmove', (e) => handleScrape('left', e));
+            areaLeft.addEventListener('touchmove', (e) => handleScrape('left', e), { passive: false });
             areaLeft.addEventListener('click', (e) => handleScrape('left', e));
-            areaLeft.addEventListener('touchstart', (e) => handleScrape('left', e));
+            areaLeft.addEventListener('touchstart', (e) => handleScrape('left', e), { passive: false });
         }
     });
 
@@ -348,17 +348,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         if (timerInterval) clearInterval(timerInterval);
         timerInterval = setInterval(() => {
             timeLeft--;
-            document.getElementById('timer').innerText = timeLeft;
+            document.getElementById('timer').innerText = Math.max(timeLeft, 0);
 
             if (timeLeft <= 0) {
-                endGame();
+                endGame(false);
             }
         }, 1000);
     }
 
     function handleScrape(legName, e) {
         if (!isPlaying) return;
-        
         if (legName !== currentLeg) return;
 
         if (e && e.cancelable) {
@@ -366,7 +365,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         }
 
         const now = Date.now();
-        if (now - lastScrapeTime < 30) return;
+        if (now - lastScrapeTime < 35) return;
         lastScrapeTime = now;
 
         score++;
@@ -383,7 +382,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             document.querySelector('.arrow-left').style.display = 'block';
             document.getElementById('hint-left').style.display = 'block';
 
-            playBeep(659.25, 'triangle', 0.2); // 切り替え音
+            playBeep(659.25, 'triangle', 0.2);
         }
 
         // 合計160回をマックスとする
@@ -436,10 +435,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     function restartGame() {
         if (timerInterval) clearInterval(timerInterval);
-        document.getElementById('game-start-screen').classList.remove('hidden');
-        document.getElementById('game-play-screen').classList.add('hidden');
-        document.getElementById('game-result-screen').classList.add('hidden');
         isPlaying = false;
+        startGame();
     }
 </script>
 
