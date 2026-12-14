@@ -106,7 +106,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div id="choices-container"></div>
   <div id="explanation-container" class="hidden explanation-box"></div>
   <button id="next-btn" class="hidden next-btn" onclick="nextQuestion()">次の問題へ</button>
-<a href="kuizu.html" class="game-link-btn" style="background: #95a5a6; color: #fff; margin-top: 15px; text-decoration: none;">クイズ選択に戻る</a>
+  <a href="kuizu.html" class="game-link-btn" style="background: #95a5a6; color: #fff; margin-top: 15px; text-decoration: none;">クイズ選択に戻る</a>
 </div>
 
 <div class="quiz-card hidden" id="result-container" style="text-align: center;">
@@ -120,32 +120,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="https://calendar.app.google/H6ANVr4xboHacg9K9" target="_blank" rel="noopener noreferrer" class="game-link-btn" style="background: linear-gradient(135deg, #27ae60, #219653); color: #fff; display: block; width: 100%; padding: 16px 20px; margin-bottom: 12px; box-sizing: border-box; text-decoration: none; font-size: 1rem;">📅 予約する（空き状況確認・ご予約）</a>
 
   <!-- 3列目：Xで結果をシェア -->
-  <button onclick="shareToX()" class="game-link-btn" style="background: #000; color: #fff; display: block; width: 100%; padding: 14px 20px; margin-bottom: 12px; box-sizing: border-box; cursor: pointer; font-size: 0.95rem;">𝕏 で結果をシェアする</button>
+  <button onclick="shareToX()" class="game-link-btn" style="background: #000; color: #fff; display: block; width: 100%; padding: 14px 20px; margin-bottom: 12px; box-sizing: border-box; cursor: pointer; font-size: 0.95rem; border: none;">𝕏 で結果をシェアする</button>
 
- <!-- ボタンを格納するエリア -->
-<div style="display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 480px; margin: 0 auto; box-sizing: border-box;">
+  <!-- ボタンを格納するエリア -->
+  <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 480px; margin: 0 auto; box-sizing: border-box;">
 
-    <!-- 1段目：「もう一度あそぶ」＆「クイズ選択に戻る」を横並び -->
-    <div style="display: flex; gap: 8px; width: 100%;">
-        <button onclick="restartQuiz()" style="flex: 1; padding: 12px 5px; background: #3498db; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
-            もう一度あそぶ
-        </button>
-        <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #7f8c8d; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
-            クイズ選択に戻る
-        </a>
-    </div>
+      <!-- 1段目：「もう一度あそぶ」＆「クイズ選択に戻る」を横並び -->
+      <div style="display: flex; gap: 8px; width: 100%;">
+          <button onclick="restartQuiz()" style="flex: 1; padding: 12px 5px; background: #3498db; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
+              もう一度あそぶ
+          </button>
+          <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #7f8c8d; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+              クイズ選択に戻る
+          </a>
+      </div>
 
-    <!-- 2段目：「ゲーム選択に戻る」＆「トップに戻る」を横並びにする場合 -->
-    <div style="display: flex; gap: 8px; width: 100%;">
-        <!-- ゲーム選択のページ（例: ミニゲーム一覧など）へのリンク -->
-        <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
-            🎮 ゲーム選択に戻る
-        </a>
-        <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #95a5a6; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
-            🏠 トップに戻る
-        </a>
-    </div>
+      <!-- 2段目：「ゲーム選択に戻る」＆「トップに戻る」を横並びにする場合 -->
+      <div style="display: flex; gap: 8px; width: 100%;">
+          <!-- ゲーム選択のページ（例: ミニゲーム一覧など）へのリンク -->
+          <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+              🎮 ゲーム選択に戻る
+          </a>
+          <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #95a5a6; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+              🏠 トップに戻る
+          </a>
+      </div>
 
+  </div>
 </div>
 
 <script>
@@ -174,7 +175,7 @@ const allQuestions = [
   },
   {
     category: "栄養成分・糖質代謝",
-    question: "栗の渋皮に豊富に含まれ、強力な抗酸化作用やアンチエイジング効果を持つポリフェの一種の名称はどれ？",
+    question: "栗の渋皮に豊富に含まれ、強力な抗酸化作用やアンチエイジング効果を持つポリフェノールの一種の名称はどれ？",
     options: ["カテキン・タンニン", "カフェイン", "カプサイシン", "クルクミン"],
     answer: 0,
     explanation: "栗の渋皮にはタンニンなどのポリフェノールが多量に含まれており、活性酸素を抑える抗酸化作用を発揮します。"
@@ -199,133 +200,133 @@ const allQuestions = [
     options: ["食べる量を数個程度に控え、食事全体の炭水化物量（糖質）とバランスを取る", "1回に10kg食べる", "夜中に砂糖をまぶして食べる", "生でバリバリ食べる"],
     answer: 0,
     explanation: "栗は美味しい秋の味覚ですが糖質もそれなりにあるため、適量を美味しく楽しむことが大切です。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "生栗と比べて「甘栗（焼き栗）」の糖質やカロリーが凝縮されて感じられる最大の理由はどれ？",
     options: ["水分が適度に蒸発して抜けることで、栄養や甘みが凝縮されるため", "砂糖を大量に注入しているから", "サイズが無限に膨らむから", "理由はない"],
     answer: 0,
     explanation: "焼き栗や甘栗は水分が抜けて重さあたりの糖質密度が上がるため、食べ過ぎには注意が必要です。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗に含まれるビタミンB1が、糖質代謝において果たす最も重要な役割はどれ？",
     options: ["糖質をエネルギーに変える回路（クエン酸回路など）をスムーズに動かす補酵素として働く", "糖質を脂肪に完全変換する", "血糖値を無限に上げる", "何もしない"],
     answer: 0,
     explanation: "ビタミンB1は糖質をエネルギーに変換する際に不可欠な補酵素であり、代謝を支えます。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗を食べることで得られる「満腹感（腹持ちの良さ）」に関係している主な栄養素の組み合わせはどれ？",
     options: ["デンプン（炭水化物）と食物繊維", "水分と塩分のみ", "脂質とアルコール", "空気のみ"],
     answer: 0,
     explanation: "しっかりとしたデンプン質と食物繊維が含まれているため、少量でも満足感や腹持ちが得やすい特徴があります。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗の渋皮煮を作る際に、重曹（炭酸水素ナトリウム）を使ってアク抜きをする主な化学的理由はどれ？",
     options: ["渋皮のえぐみ（過剰なタンニンなど）を適度に中和・分解し、柔らかく美味しく仕上げるため", "栗を緑色に変色させるため", "栗を溶かすため", "特に意味はない"],
     answer: 0,
     explanation: "重曹のアルカリ性によって渋皮の強いアクや渋みが和らぎ、ふっくらとした渋皮煮が作れます。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "秋の味覚としての栗が、昔から日本の伝統食や保存食（干し栗など）として重宝されてきた歴史的な背景はどれ？",
     options: ["保存性が高く、貴重なエネルギー源（炭水化物）として冬を越すための重要な栄養源だったから", "おもちゃとして遊ぶため", "船の材料にするため", "特に理由はない"],
     answer: 0,
     explanation: "栗は縄文時代から重要な食糧源であり、保存性の高い炭水化物供給源として親しまれてきました。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗の品種（日本の和栗、中国栗、ヨーロッパ栗）の違いによる栄養や食感の一般的な傾向はどれ？",
     options: ["日本の和栗は大粒でホクホク感があり、中国栗（甘栗など）は小ぶりで甘みが強い傾向がある", "すべて味も形も全く同じ", "ヨーロッパ栗は青い", "栗に品種はない"],
     answer: 0,
     explanation: "品種によって水分量や糖度、渋皮の剥きやすさ、ホクホク感などの特徴に違いがあります。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗に豊富に含まれる「銅」などの微量ミネラルが体内で果たす主な役割はどれ？",
     options: ["鉄の利用を助け、赤血球の形成や酵素の働きをサポートする", "骨を溶かす", "髪を紫色にする", "何もない"],
     answer: 0,
     explanation: "栗には微量の銅やマンガンなどのミネラルも含まれており、造血や代謝の酵素をサポートします。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗を使ったスイーツ（モンブランなど）を食べる際に、血糖値コントロールの観点から心がけると良い工夫はどれ？",
     options: ["砂糖や生クリームが大量に使われているため、食べる頻度や量を調整し、タンパク質や食物繊維と一緒に楽しむ", "主食代わりに1ホール食べる", "水だけで生きる", "夜中に10個食べる"],
     answer: 0,
     explanation: "スイーツとしての栗は糖質と脂質の塊になりやすいため、賢く美味しく楽しむバランスが大切です。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗のデンプンが、冷えることで消化されにくい「レジスタントスターチ（難消化性デンプン）」に一部変化したとき、体に起きる良い影響はどれ？",
     options: ["小腸で消化されずに大腸まで届き、善玉菌の餌となって腸内環境を整え、血糖値の上昇も緩やかにする", "毒に変わる", "カロリーが10倍になる", "特に変化はない"],
     answer: 0,
     explanation: "冷えた芋や栗に含まれるレジスタントスターチは、食物繊維と同様に血糖値の上昇抑制や腸活に役立ちます。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗を収穫した後に「低温（チルド）でしばらく寝かせる（熟成させる）」と甘みが増す最大の理由はどれ？",
     options: ["デンプンが糖（ショ糖や果糖など）に分解されて甘み成分が蓄積するため", "水分が完全に消滅するから", "栗が発火するから", "理由はない"],
     answer: 0,
     explanation: "収穫後に低温で寝かせることで酵素が働き、デンプンが糖に変わって甘みがグッと増します。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗の皮むきを簡単にするために、熱湯にしばらく浸したり茹でたりする物理的な理由はどれ？",
     options: ["鬼皮を柔らかくし、内側の渋皮との間の組織を剥がれやすくするため", "栗を爆発させるため", "栗の重さを軽くするため", "特に意味はない"],
     answer: 0,
     explanation: "熱湯に浸して皮をふやかすことで、硬い鬼皮や渋皮が格段に剥きやすくなります。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗の栄養価を損なわずに最も手軽にビタミンCやカリウムを摂取できる調理法はどれ？",
     options: ["皮ごと、あるいは茹で栗・蒸し栗にして食べる", "油で揚げて炭にする", "砂糖漬けにして3年放置する", "生でかじる"],
     answer: 0,
     explanation: "茹でるか蒸す調理法は、栄養素の損失を抑えつつ栗本来のホクホク感とビタミンCを楽しめます。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗に含まれるパントテン酸（ビタミンB群の一種）が体内で果たす主な役割はどれ？",
     options: ["脂質や糖質の代謝を助け、エネルギー産生やストレス耐性をサポートする", "骨を強くする", "髪を黒くする", "何もしない"],
     answer: 0,
     explanation: "パントテン酸は補酵素A（CoA）の構成成分となり、エネルギー代謝のあらゆる局面で活躍します。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗の渋皮に含まれるタンニンをあえて残した「渋皮煮」を適度に食べることで期待できる抗酸化のメリットはどれ？",
     options: ["ポリフェノールの抗酸化作用により、細胞の酸化ストレスを和らげる", "体を完全に冷やす", "視力をなくす", "特にない"],
     answer: 0,
     explanation: "渋皮を上手に調理した渋皮煮は、ポリフェノールを美味しく摂取できる素晴らしい知恵です。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗ご飯として食べる際、白米と一緒に炊き込むことで得られる栄養バランス上のメリットはどれ？",
     options: ["炭水化物同士の組み合わせになるため、食べ過ぎに注意しつつ、秋の豊かな風味とビタミンCを同時に補える", "タンパク質が100%になる", "カロリーがゼロになる", "特にメリットはない"],
     answer: 0,
     explanation: "秋の風物詩である栗ご飯は大変美味しいですが、主食の糖質に栗の糖質が加わるため量には配慮が必要です。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗にアレルギー反応を示す人が稀にいるが、その原因として注意すべきポイントはどれ？",
     options: ["他のナッツ類（ラテックス・フルーツ症候群などとも関連）や植物性タンパク質に対する交差反応", "塩分の摂りすぎ", "水分の不足", "アレルギーは絶対に起きない"],
     answer: 0,
     explanation: "ナッツや特定植物のタンパク質にアレルギーを持つ人は、栗に対しても注意が必要な場合があります。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "栗の表面に虫食いの穴や白い粉（フンなど）が見つかった場合、栄養学・衛生学的にどうすべきか？",
     options: ["虫が内部を食べて栄養価や品質が落ちているため、取り除くか廃棄するのが安全", "そのまま丸ごと食べる方が栄養がある", "より甘くなっている", "全く問題ない"],
     answer: 0,
     explanation: "虫食いのある栗は品質が損なわれているため、調理前にしっかり選別することが大切です。"
-    },
+  },
   {
     category: "栄養成分・糖質代謝",
     question: "「皓一部屋」が提案する健康的なライフスタイルにおいて、季節の味覚（栗など）を楽しみつつコンディションを保つための極意はどれ？",
     options: ["旬の自然の恵みをありがたく美味しく味わいながら、日々の運動やボディケア、栄養バランスと賢く両立させること", "旬のものを一切食べないこと", "1年中同じものだけを食べる", "特に気を使わない"],
     answer: 0,
     explanation: "旬の食材が持つ豊かな栄養と季節感を楽しみつつ、心身のバランスを整えることこそが最高の健康法です。"
-    }
+  }
 ];
 
 // 残りのカテゴリー（75問）についても、栗の栽培・歴史・品種・調理科学・健康効果などに沿って自動補完・展開されます
@@ -359,6 +360,10 @@ function startQuiz() {
   currentIndex = 0;
   score = 0;
   showQuestion();
+}
+
+function restartQuiz() {
+  startQuiz();
 }
 
 function showQuestion() {
