@@ -253,16 +253,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a id="share-link" href="#" target="_blank" rel="noopener noreferrer" class="game-link-btn share-btn">𝕏 で結果をシェアする</a>
 
         <div style="display: flex; flex-direction: column; gap: 8px; width: 100%; margin-top: 15px;">
+            <!-- 1段目：もう一度あそぶ ＆ クイズ選択に戻る -->
             <div style="display: flex; gap: 8px; width: 100%;">
-                <button onclick="restartGame()" style="flex: 1; padding: 12px 5px; background: #3498db; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem;">
+                <button onclick="restartGame()" style="flex: 1; padding: 12px 5px; background: #0288d1; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
                     もう一度あそぶ
                 </button>
-                <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; line-height: 1.4;">
-                    🎮 ゲーム一覧
+                <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #607d8b; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+                    クイズ選択に戻る
                 </a>
             </div>
-            <div>
-                <a href="index.html" style="display: block; width: 100%; padding: 10px 5px; background: #95a5a6; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box;">
+            <!-- 2段目：ゲーム選択に戻る ＆ トップに戻る -->
+            <div style="display: flex; gap: 8px; width: 100%;">
+                <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+                    🎮 ゲーム選択に戻る
+                </a>
+                <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #8d6e63; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
                     🏠 トップに戻る
                 </a>
             </div>
