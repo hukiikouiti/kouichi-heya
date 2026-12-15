@@ -208,13 +208,6 @@
     .hidden {
       display: none !important;
     }
-    .back-link {
-      display: block;
-      margin-top: 15px;
-      color: #3498db;
-      font-size: 0.85rem;
-      text-decoration: none;
-    }
   </style>
 </head>
 <body>
@@ -251,14 +244,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="shoulder-result-screen" class="hidden">
       <h2 style="color: #27ae60; font-size: 1.2rem;">✨ 肩首ほぐし完了！</h2>
       <p id="shoulder-result-message"></p>
-      <a id="shoulder-share-link" href="#" target="_blank" rel="noopener noreferrer" class="game-link-btn share-btn">𝕏 で結果をシェアする</a>
       <a href="https://lin.ee/7Lb96Ev" target="_blank" rel="noopener noreferrer" class="game-link-btn line-btn">🟢 LINEお友達追加</a>
       <a href="https://calendar.app.google/H6ANVr4xboHacg9K9" target="_blank" rel="noopener noreferrer" class="game-link-btn reserve-btn">📅 予約する（空き状況確認・ご予約）</a>
-      <div style="display: flex; gap: 10px; width: 100%; margin-bottom: 12px; box-sizing: border-box;">
-        <button onclick="resetGame('shoulder')" style="background: #3498db; color: #fff; flex: 1; padding: 14px 10px; border-radius: 14px; font-weight: bold; border: none; cursor: pointer; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-size: 0.95rem;">もう一度あそぶ</button>
-        <a href="game.html" style="background: #95a5a6; color: #fff; flex: 1; padding: 14px 10px; border-radius: 14px; font-weight: bold; text-decoration: none; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-size: 0.95rem;">ゲーム選択に戻る</a>
+      <a id="shoulder-share-link" href="#" target="_blank" rel="noopener noreferrer" class="game-link-btn share-btn">𝕏 で結果をシェアする</a>
+
+      <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; margin-top: 12px; box-sizing: border-box;">
+        <div style="display: flex; gap: 8px; width: 100%;">
+          <button onclick="resetGame('shoulder')" style="flex: 1; padding: 12px 5px; background: #0288d1; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
+            もう一度あそぶ
+          </button>
+          <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #607d8b; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+            クイズ選択に戻る
+          </a>
+        </div>
+        <div style="display: flex; gap: 8px; width: 100%;">
+          <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+            🎮 ゲーム選択に戻る
+          </a>
+          <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #8d6e63; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+            🏠 トップに戻る
+          </a>
+        </div>
       </div>
-      <a href="index.html" class="game-link-btn" style="background: #7f8c8d; color: #fff; display: block; width: 100%; padding: 14px 20px; box-sizing: border-box; text-decoration: none; font-size: 0.95rem;">🏠 トップに戻る</a>
     </div>
   </div>
 
@@ -280,14 +287,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="back-result-screen" class="hidden">
       <h2 style="color: #27ae60; font-size: 1.2rem;">✨ 背中・腰ほぐし完了！</h2>
       <p id="back-result-message"></p>
-      <a id="back-share-link" href="#" target="_blank" rel="noopener noreferrer" class="game-link-btn share-btn">𝕏 で結果をシェアする</a>
       <a href="https://lin.ee/7Lb96Ev" target="_blank" rel="noopener noreferrer" class="game-link-btn line-btn">🟢 LINEお友達追加</a>
       <a href="https://calendar.app.google/H6ANVr4xboHacg9K9" target="_blank" rel="noopener noreferrer" class="game-link-btn reserve-btn">📅 予約する（空き状況確認・ご予約）</a>
-      <div style="display: flex; gap: 10px; width: 100%; margin-bottom: 12px; box-sizing: border-box;">
-        <button onclick="resetGame('back')" style="background: #3498db; color: #fff; flex: 1; padding: 14px 10px; border-radius: 14px; font-weight: bold; border: none; cursor: pointer; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-size: 0.95rem;">もう一度あそぶ</button>
-        <a href="game.html" style="background: #95a5a6; color: #fff; flex: 1; padding: 14px 10px; border-radius: 14px; font-weight: bold; text-decoration: none; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-size: 0.95rem;">ゲーム選択に戻る</a>
+      <a id="back-share-link" href="#" target="_blank" rel="noopener noreferrer" class="game-link-btn share-btn">𝕏 で結果をシェアする</a>
+
+      <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; margin-top: 12px; box-sizing: border-box;">
+        <div style="display: flex; gap: 8px; width: 100%;">
+          <button onclick="resetGame('back')" style="flex: 1; padding: 12px 5px; background: #0288d1; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
+            もう一度あそぶ
+          </button>
+          <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #607d8b; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+            クイズ選択に戻る
+          </a>
+        </div>
+        <div style="display: flex; gap: 8px; width: 100%;">
+          <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+            🎮 ゲーム選択に戻る
+          </a>
+          <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #8d6e63; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+            🏠 トップに戻る
+          </a>
+        </div>
       </div>
-      <a href="index.html" class="game-link-btn" style="background: #7f8c8d; color: #fff; display: block; width: 100%; padding: 14px 20px; box-sizing: border-box; text-decoration: none; font-size: 0.95rem;">🏠 トップに戻る</a>
     </div>
   </div>
 
@@ -324,10 +345,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <!-- 1段目：「もう一度あそぶ」＆「クイズ選択に戻る」を横並び -->
         <div style="display: flex; gap: 8px; width: 100%;">
-          <button onclick="resetGame('hand')" style="flex: 1; padding: 12px 5px; background: #3498db; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
+          <button onclick="resetGame('hand')" style="flex: 1; padding: 12px 5px; background: #0288d1; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.9rem; box-sizing: border-box;">
             もう一度あそぶ
           </button>
-          <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #7f8c8d; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+          <a href="kuizu.html" style="flex: 1; display: block; padding: 12px 5px; background: #607d8b; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
             クイズ選択に戻る
           </a>
         </div>
@@ -337,7 +358,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="game.html" style="flex: 1; display: block; padding: 12px 5px; background: #e67e22; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
             🎮 ゲーム選択に戻る
           </a>
-          <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #95a5a6; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
+          <a href="index.html" style="flex: 1; display: block; padding: 12px 5px; background: #8d6e63; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; box-sizing: border-box; line-height: 1.4;">
             🏠 トップに戻る
           </a>
         </div>
