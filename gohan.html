@@ -211,13 +211,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div id="result-message" style="font-size: 1rem; margin: 15px 0; color: #333; line-height: 1.6;"></div>
 
         <!-- 1列目：LINEお友達追加（太ボタン） -->
-        <a href="https://lin.ee/7Lb96Ev" target="_blank" class="game-link-btn" style="background: linear-gradient(135deg, #06c755, #05b34c); color: #fff; display: block; width: 100%; padding: 16px 20px; margin-bottom: 12px; box-sizing: border-box; text-decoration: none; font-size: 1rem;">🟢 LINEお友達追加</a>
+        <a href="https://lin.ee/7Lb96Ev" target="_blank" rel="noopener noreferrer" class="game-link-btn" style="background: linear-gradient(135deg, #06c755, #05b34c); color: #fff; display: block; width: 100%; padding: 16px 20px; margin-bottom: 12px; box-sizing: border-box; text-decoration: none; font-size: 1rem;">🟢 LINEお友達追加</a>
 
         <!-- 2列目：予約する（太ボタン） -->
-        <a href="https://calendar.app.google/H6ANVr4xboHacg9K9" target="_blank" class="game-link-btn" style="background: linear-gradient(135deg, #27ae60, #219653); color: #fff; display: block; width: 100%; padding: 16px 20px; margin-bottom: 12px; box-sizing: border-box; text-decoration: none; font-size: 1rem;">📅 予約する（空き状況確認・ご予約）</a>
+        <a href="https://calendar.app.google/H6ANVr4xboHacg9K9" target="_blank" rel="noopener noreferrer" class="game-link-btn" style="background: linear-gradient(135deg, #27ae60, #219653); color: #fff; display: block; width: 100%; padding: 16px 20px; margin-bottom: 12px; box-sizing: border-box; text-decoration: none; font-size: 1rem;">📅 予約する（空き状況確認・ご予約）</a>
 
         <!-- 3列目：Xで結果をシェア -->
-        <a id="share-link" target="_blank" class="game-link-btn" style="background: #000; color: #fff; display: block; width: 100%; padding: 14px 20px; margin-bottom: 12px; box-sizing: border-box; text-decoration: none; font-size: 0.95rem;">𝕏 で結果をシェアする</a>
+        <a id="share-link" target="_blank" rel="noopener noreferrer" class="game-link-btn" style="background: #000; color: #fff; display: block; width: 100%; padding: 14px 20px; margin-bottom: 12px; box-sizing: border-box; text-decoration: none; font-size: 0.95rem;">𝕏 で結果をシェアする</a>
 
         <!-- ボタンを格納するエリア -->
         <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 480px; margin: 0 auto; box-sizing: border-box;">
@@ -362,7 +362,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     }
 
     function updateMeter() {
-        const percentage = (score / 20) * 100;
+        const percentage = Math.round((score / 20) * 100);
         document.getElementById('meter-bar').style.width = percentage + '%';
         document.getElementById('meter-text').innerText = '血糖値: ' + percentage + '%';
     }
