@@ -44,9 +44,20 @@
         .sms-btn { display: inline-block; background-color: #1976d2; color: #ffffff; font-size: 14px; font-weight: bold; padding: 10px 18px; border-radius: 50px; text-decoration: none; box-shadow: 0 2px 6px rgba(25, 118, 210, 0.3); margin-top: 6px; }
         .sms-btn:hover { background-color: #1565c0; }
 
-        .back-to-top { background-color: #ffffff; color: #333333; padding: 6px 12px; border: 1px solid #cccccc; border-radius: 4px; text-decoration: none; font-size: 12px; }
+        /* 右下固定追従バー */
+        .fixed-cta-bar { position: fixed; bottom: 20px; right: 20px; z-index: 999; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; max-width: calc(100vw - 24px); }
+        .fixed-top-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+        .fixed-sub-btn { background-color: #ffffff; color: #333333; padding: 6px 10px; border: 1px solid #cccccc; border-radius: 4px; text-decoration: none; font-size: 12px; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.15); white-space: nowrap; }
+        .fixed-sub-btn:hover { background-color: #f8f8f8; }
+        .fixed-action-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+
         .footer { text-align: center; padding: 20px; background-color: #ffffff; border-top: 1px solid #eaeaea; font-size: 14px; margin-top: 30px; }
         @keyframes flash { 0% { opacity: 1; } 50% { opacity: 0.3; } 100% { opacity: 1; } }
+
+        @media screen and (max-width: 768px) {
+            .fixed-cta-bar a { font-size: 12px !important; line-height: 1.2 !important; }
+            .footer { padding-bottom: 120px !important; }
+        }
     </style>
 </head>
 <body>
@@ -114,7 +125,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </ul>
         </div>
       </div>
-    </div>
     </div>
 
     <!-- ▼ 保有資格セクション -->
@@ -194,8 +204,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     お使いのブラウザは動画再生に対応していません。
                 </video>
             </div>
-           
-     
 
             <div style="margin: 40px auto 20px;">
                 <h2 style="color: #eb0e0e; font-size: 28px; font-weight: bold; text-align: center; margin-bottom: 15px;">アハ動画</h2>
@@ -276,7 +284,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
             </div>
         </details>
-        
 
         <details class="faq-item">
             <summary class="faq-q">Q7. 料金はいくらですか？支払方法は何がありますか？時間はどのくらいですか？</summary>
@@ -406,10 +413,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p style="font-size: 12px; color: #888; margin-top: 5px;">音声：VOICEVOX:青山龍星</p>
 </div>
 
-<!-- 画面右下の固定ボタンセット -->
-<div style="position: fixed; bottom: 20px; right: 20px; z-index: 999; display: flex; flex-direction: column; gap: 6px; align-items: flex-end;">
-    <a href="#top" class="back-to-top">▲ トップへ</a>
-    <div style="display: flex; gap: 6px; align-items: center;">
+<!-- 右下固定追従バー -->
+<div class="fixed-cta-bar">
+    <div class="fixed-top-row">
+        <a href="#top" class="fixed-sub-btn">▲ トップへ</a>
+        <a href="profile.html" class="fixed-sub-btn">プロフィール</a>
+        <a href="price.html" class="fixed-sub-btn">ご利用ガイド</a>
+    </div>
+    <div class="fixed-action-row">
         <a href="https://lin.ee/NNtARDE" target="_blank" rel="noopener noreferrer" style="background: #06c755; color: #fff; font-size: 12px; font-weight: bold; padding: 12px 10px; border-radius: 8px; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.2); text-align: center;">LINE</a>
         <a href="https://allmylinks.com/hukiikouiti1977" target="_blank" rel="noopener noreferrer" style="background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%); color: #fff; font-size: 12px; font-weight: bold; padding: 12px 10px; border-radius: 8px; text-decoration: none; box-shadow: 0 2px 4px rgba(255, 65, 108, 0.35); text-align: center;">問合せ</a>
         <a href="https://calendar.app.google/H6ANVr4xboHacg9K9" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: linear-gradient(180deg, #f39800 0%, #e67200 100%); color: #ffffff; font-size: 14px; font-weight: bold; text-align: center; padding: 10px 14px; border-radius: 30px; text-decoration: none; box-shadow: 0 3px 6px rgba(0,0,0,0.3); font-family: sans-serif; animation: flash 1.5s infinite;">今すぐ予約</a>
