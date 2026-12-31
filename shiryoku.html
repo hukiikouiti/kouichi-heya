@@ -11,6 +11,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <title>ランドルト環 反射バトル - 皓一部屋</title>
     <link rel="icon" href="KF (1).png" type="image/png">
     <style>
@@ -310,7 +311,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             gain.gain.setValueAtTime(0.2, audioCtx.currentTime);
             gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.15);
             osc.connect(gain);
-            gain.connect(audioCtx.destination);
+            osc.connect(audioCtx.destination);
             osc.start();
             osc.stop(audioCtx.currentTime + 0.15);
         } catch (e) {}
@@ -328,7 +329,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             gain.gain.setValueAtTime(0.15, audioCtx.currentTime);
             gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.2);
             osc.connect(gain);
-            gain.connect(audioCtx.destination);
+            osc.connect(audioCtx.destination);
             osc.start();
             osc.stop(audioCtx.currentTime + 0.2);
         } catch (e) {}
