@@ -32,11 +32,21 @@
         @keyframes blink-anime { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
         .blink-target { animation: blink-anime 1.2s infinite; }
 
+        .sms-btn { display: inline-block; background-color: #1976d2; color: #ffffff; font-size: 14px; font-weight: bold; padding: 10px 18px; border-radius: 50px; text-decoration: none; box-shadow: 0 2px 6px rgba(25, 118, 210, 0.3); margin-top: 6px; }
+
+        /* 右下固定追従バー */
+        .fixed-cta-bar { position: fixed; bottom: 20px; right: 20px; z-index: 999; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; max-width: calc(100vw - 24px); }
+        .fixed-top-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+        .fixed-sub-btn { background-color: #ffffff; color: #333333; padding: 6px 10px; border: 1px solid #cccccc; border-radius: 4px; text-decoration: none; font-size: 12px; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.15); white-space: nowrap; }
+        .fixed-sub-btn:hover { background-color: #f8f8f8; }
+        .fixed-action-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+
         @media screen and (max-width: 768px) {
-            body, p, span, li, td, div { font-size: 20px !important; font-weight: 600 !important; line-height: 1.8 !important; }
+            body, p, span, li:not(.menu-list li), td, div:not(.menu-list div):not(.menu-list details *):not(.fixed-cta-bar):not(.fixed-cta-bar div) { font-size: 20px !important; font-weight: 600 !important; line-height: 1.8 !important; }
+            .fixed-cta-bar a { font-size: 12px !important; line-height: 1.2 !important; }
+            .footer { padding-bottom: 120px !important; }
         }
 
-        .back-to-top { position: fixed; bottom: 20px; right: 20px; background-color: #ffffff; color: #333333; padding: 6px 12px; border: 1px solid #cccccc; border-radius: 4px; text-decoration: none; font-size: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.15); z-index: 999; }
         .footer { text-align: center; padding: 20px; background-color: #ffffff; border-top: 1px solid #eaeaea; font-size: 14px; margin-top: 30px; }
 
         .course-card { cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; position: relative; }
@@ -72,7 +82,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="header">
     <h2 id="guide" style="font-size: 32px; margin: 0 0 10px 0; color: #333333; font-weight: bold; text-align: center;">ご利用ガイド＆料金・コースメニュー <br> <br>名古屋 ゲイマッサージ ｜皓一部屋</h2>
- <nav class="menu-list">
+    <nav class="menu-list">
         <ul>
             <li><a href="index.html">トップ</a></li>
             <li><a href="profile.html">プロフィール</a></li>  
@@ -94,7 +104,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </details>
             </li>
         </ul>
- </nav>
+    </nav>
 </div>
 
 <div class="container">
@@ -349,9 +359,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
    <p>&copy; 2026-<script>document.write(new Date().getFullYear());</script> 皓一部屋. All Rights Reserved.</p>
 </div>
 
-<div style="position: fixed; bottom: 20px; right: 20px; z-index: 999; display: flex; flex-direction: column; gap: 6px; align-items: flex-end;">
-    <a href="#top" class="back-to-top" style="position: static; margin: 0;">▲ トップへ</a>
-    <div style="display: flex; gap: 6px; align-items: center;">
+<!-- 右下固定追従バー -->
+<div class="fixed-cta-bar">
+    <div class="fixed-top-row">
+        <a href="#top" class="fixed-sub-btn">▲ トップへ</a>
+        <a href="profile.html" class="fixed-sub-btn">プロフィール</a>
+    </div>
+    <div class="fixed-action-row">
         <a href="https://lin.ee/NNtARDE" target="_blank" rel="noopener noreferrer" style="background: #06c755; color: #fff; font-size: 12px; font-weight: bold; padding: 12px 10px; border-radius: 8px; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">LINE</a>
         <a href="https://allmylinks.com/hukiikouiti1977" target="_blank" rel="noopener noreferrer" style="background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%); color: #fff; font-size: 12px; font-weight: bold; padding: 12px 10px; border-radius: 8px; text-decoration: none; box-shadow: 0 2px 4px rgba(255, 65, 108, 0.35);">問合せ</a>
         <a href="https://calendar.app.google/H6ANVr4xboHacg9K9" target="_blank" rel="noopener noreferrer" class="blink-target" style="display: inline-block; background: linear-gradient(180deg, #f39800 0%, #e67200 100%); color: #ffffff; font-size: 14px; font-weight: bold; padding: 10px 14px; border-radius: 30px; text-decoration: none; box-shadow: 0 3px 6px rgba(0,0,0,0.3);">今すぐ予約</a>
